@@ -1,0 +1,41 @@
+.tablazat {
+    overflow-x: auto;   /* vízszintes görgetés engedélyezése */
+    max-width: 100%;    /* ne lépje túl a szülő szélességét */
+}
+
+
+table {
+    border-collapse: collapse; text-align: center; width: 70%;
+    border: solid black;
+    border-top: none;
+    
+}
+
+caption {
+    font-weight: bold; font-size: 1.1em;
+    background-color: rgb(1, 57, 121);
+    color: white;
+    border-top: solid black;
+    border-left: solid black;
+    border-right: solid black;
+    text-align: center;
+}
+
+thead {
+    background-color: #5086bb; color: white;
+}
+
+tfoot {
+    font-weight: bold; background-color: #ecf0f1;
+}
+
+
+
+
+.osszesen {
+    border: solid black;
+}
+
+td:nth-child(1) {
+    text-align: left
+}
